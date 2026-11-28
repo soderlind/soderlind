@@ -26,7 +26,7 @@ Repos below are my WordPress plugins hosted here at GitHub. Easy to install. [Pl
 <tr>
 <td colspan="2">
 
-### Virtual Media Folders
+### <a href="https://github.com/soderlind/virtual-media-folders#readme">Virtual Media Folders</a> ⭐ 24
 
 <p><a href='https://github.com/soderlind/virtual-media-folders'><b>Virtual Media Folders</b></a> brings folder organization to your WordPress Media Library. Organize your media files into hierarchical folders <strong>without moving files on disk</strong>. Folders are virtual, so your URLs never change. Also available on <a href="https://wordpress.org/plugins/virtual-media-folders/" target="_blank">WordPress.org</a>.</p><h3>Add-ons available:</h3>
 
